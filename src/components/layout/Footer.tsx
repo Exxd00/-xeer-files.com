@@ -15,6 +15,7 @@ const footerLinks = {
     { key: 'faq', href: '/help' },
   ],
   legal: [
+    { key: 'Impressum', href: '/impressum' },
     { key: 'privacy', href: '/legal/privacy' },
     { key: 'terms', href: '/legal/terms' },
     { key: 'cookies', href: '/legal/cookies' },

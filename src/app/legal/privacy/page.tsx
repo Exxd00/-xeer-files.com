@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Link from 'next/link';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 
@@ -125,7 +126,7 @@ export default function PrivacyPage() {
                   <p>
                     For privacy-related questions, contact us at:<br />
                     Email: privacy@xeer-files.com<br />
-                    Address: Xeer Files Inc.
+                    <Link href="/impressum" className="underline">Operator and postal address (Impressum)</Link>
                   </p>
                 </div>
               </motion.div>
